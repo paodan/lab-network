@@ -1,0 +1,9 @@
+Host lab-workstation
+    HostName 100.80.10.30
+    User wtao
+    IdentityFile ~/.ssh/id_ed25519
+    AddKeysToAgent yes
+    UseKeychain yes
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+

@@ -1,0 +1,5 @@
+flowchart LR
+    P2["P2 Solo 原始信号"] --> WS["工作站本地 SSD"]
+    WS -->|"后台同步 / 归档"| NAS["NAS"]
+    NAS --> ANALYSIS["生信分析 / 长期归档"]
+

@@ -1,0 +1,6 @@
+device,role,interface,campus_ip,lab_ip,mac_address,owner,notes
+workstation,sequencing workstation,eno2,,192.168.50.1,,,
+nas,storage,LAN1,,192.168.50.10,,,
+lab-pc-01,lab computer,ethernet,,192.168.50.101,,,
+macbook,remote admin,Tailscale,100.x.x.x,,,,校外管理设备
+

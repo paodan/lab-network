@@ -1,0 +1,6 @@
+range,purpose,assignment,notes
+192.168.50.1,workstation lab NIC,static,Ubuntu 2.5GbE interface
+192.168.50.10,NAS,static,Synology DSM lab interface
+192.168.50.20-49,future servers,reserved,compute nodes or additional workstations
+192.168.50.101-199,lab computers,static/manual,client machines on lab switch
+

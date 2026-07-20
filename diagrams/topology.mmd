@@ -1,0 +1,23 @@
+flowchart TB
+    subgraph "校外"
+        MAC["MacBook"]
+    end
+
+    subgraph "校园网"
+        CAMPUS["校园网认证与互联网出口"]
+    end
+
+    subgraph "实验室数据内网 192.168.50.0/24"
+        SW["2.5G 交换机"]
+        WS["Ubuntu 工作站<br/>lab NIC: 192.168.50.1"]
+        NAS["NAS<br/>192.168.50.10"]
+        PC1["实验室电脑<br/>192.168.50.101"]
+    end
+
+    P2["P2 Solo"] -->|"USB-C"| WS
+    WS -->|"2.5GbE"| SW
+    NAS -->|"2.5GbE"| SW
+    PC1 -->|"2.5GbE"| SW
+    WS -->|"Wi-Fi 或独立有线网卡"| CAMPUS
+    MAC -->|"Tailscale 100.x.x.x"| WS
+
